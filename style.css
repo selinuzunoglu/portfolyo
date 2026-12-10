@@ -352,3 +352,5 @@ ul{list-style:none}
 .pcard.big h3{font-size:clamp(24px,2.4vw,32px)}
 .pbody{padding:24px 26px 26px}
 @media (max-width:860px){.cards{grid-template-columns:1fr}}
+
+.sk.wide{grid-column:1/-1}
