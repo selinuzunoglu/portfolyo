@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://selinuzunoglu.com.tr/sitemap.xml
